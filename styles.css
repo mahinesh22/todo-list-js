@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    background: mistyrose;
+}
+
+.m-20 {
+    margin: 20px;
+}
+.p-5 {
+    padding: 5px;
+}
+.flex {
+    display: flex;
+    gap: 10px;
+}
+.title {
+    justify-content: center;
+    margin: 20px;
+    text-decoration: underline;
+}
+
+.todo-list-section {
+    margin: 20px;
+    color: darkslateblue;
+}
+
+.add-edit-fields {
+    gap: 10px;
+    justify-items: flex-start;
+}
+
+.input-text {
+    width: 50%;
+    border: 1px black solid;
+    padding: 10px;
+}
+
+.btn {
+    min-width: 100px;
+    background: blue;
+    color: white;
+    cursor: pointer;
+}
+.btn:hover {
+    background: darkseagreen;
+    color: blue;
+}
+.btn:disabled {
+    background: silver;
+    color: black;
+    cursor: not-allowed;
+}
